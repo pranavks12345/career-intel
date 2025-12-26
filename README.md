@@ -24,5 +24,5 @@ python scripts/run.py
 - **Backend**: FastAPI, WebSocket, Anthropic API
 - **ML**: scikit-learn, XGBoost, LightGBM, SHAP, spaCy, sentence-transformers
 - **Frontend**: React, Tailwind CSS, Vite
-- **Data**: Reddit API, HuggingFace Datasets, Claude Generation
+- **Data**: Reddit API, HuggingFace Datasets
 
